@@ -12,6 +12,10 @@
     --color-wave-1: #1f1f1f;
     --color-wave-2: #3a3a3a;
     --color-wave-3: #5c5c5c;
+    --color-error: #c62828;
+    --color-error-bg: #fdecea;
+    --color-valid: #2e7d32;
+    --color-valid-bg: #edf7ed;
     --color-transparent: transparent;
 }
 
@@ -107,6 +111,11 @@
 .button:hover {
     color: var(--color-black);
     background-color: var(--color-white);
+}
+
+.button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
 }
 
 /* Блок hero (Flexbox) */
@@ -299,11 +308,35 @@
     font-weight: bold;
 }
 
+/* Панель состояния таблицы возможностей */
+
+.features-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 30px;
+    padding: 14px 18px;
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+}
+
+.features-bar__status {
+    margin: 0;
+    color: var(--color-gray);
+}
+
+.features-bar__status_error {
+    color: var(--color-error);
+    font-weight: bold;
+}
+
 /* Блок table */
 
 .table {
     width: 100%;
-    margin-top: 30px;
+    margin-top: 18px;
     border-collapse: collapse;
     background-color: var(--color-white);
 }
@@ -339,8 +372,8 @@
 .form {
     display: flex;
     flex-direction: column;
-    gap: 10px;
-    max-width: 420px;
+    gap: 8px;
+    max-width: 440px;
     margin: 45px auto;
     padding: 32px;
     background-color: var(--color-white);
@@ -364,8 +397,42 @@
     font: inherit;
 }
 
+.form__input_error {
+    border-color: var(--color-error);
+    background-color: var(--color-error-bg);
+}
+
+.form__input_valid {
+    border-color: var(--color-valid);
+    background-color: var(--color-valid-bg);
+}
+
+.form__hint {
+    min-height: 18px;
+    font-size: 13px;
+    color: var(--color-gray);
+}
+
+.form__hint_error {
+    color: var(--color-error);
+}
+
+.form__hint_valid {
+    color: var(--color-valid);
+}
+
 .form__checkbox {
-    margin: 10px 0;
+    margin-top: 6px;
+}
+
+.form__status_success {
+    color: var(--color-valid);
+    font-weight: bold;
+}
+
+.form__status_error {
+    color: var(--color-error);
+    font-weight: bold;
 }
 
 /* Блок footer */
