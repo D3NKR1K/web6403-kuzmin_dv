@@ -425,16 +425,6 @@
     margin-top: 6px;
 }
 
-.form__status_success {
-    color: var(--color-valid);
-    font-weight: bold;
-}
-
-.form__status_error {
-    color: var(--color-error);
-    font-weight: bold;
-}
-
 /* Блок footer */
 
 .footer {

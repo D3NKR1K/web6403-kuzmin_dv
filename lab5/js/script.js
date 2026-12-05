@@ -70,8 +70,6 @@ form.addEventListener("submit", async (event) => {
 
     const isValid = validateLogin() & validatePassword() & validateAgreement();
     if (!isValid) {
-        formStatus.textContent = "Исправьте ошибки в форме";
-        formStatus.className = "form__status form__status_error";
         return;
     }
 
